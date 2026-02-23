@@ -1,89 +1,111 @@
 <h1 align="center">
-  <div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Georgia&weight=700&size=35&pause=1000&color=39F3BB&center=true&vCenter=true&width=600&height=70&lines=Welcome+to+my+GitHub!;I'm+Saloni+Shaw" alt="Typing SVG" />
-  </div>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=36&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&height=80&lines=Hi+👋+I'm+Saloni+Shaw;2nd+Year+CSE+(AI)+Student+@+IEM+Kolkata;Full+Stack+MERN+Developer;Exploring+Machine+Learning+%26+Data;Building+Real-World+Solutions" />
 </h1>
 
-<h3 align="center">
-  Full Stack (MERN) Developer | Learning Machine Learning | DSA & Problem Solving Enthusiast
-</h3>
+<p align="center">
+  🎓 <b>2nd Year B.Tech CSE (AI) Student at IEM Kolkata</b><br/>
+  💡 Passionate about building <b>real-world, user-focused solutions</b><br/>
+  🚀 Blending <b>Full Stack Development</b> with <b>Data, ML & Problem Solving</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20%2B%20ML-6C63FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem%20Solving-DSA%20%26%20LeetCode-FF6EC7?style=for-the-badge"/>
+</p>
 
 ---
 
-## 🚀 About Me
+## 🌟 About Me
 
-I am a **B.Tech CSE (AI) student** with a strong foundation in **frontend and backend development**.  
-I enjoy building **real-world, user-facing applications** and am actively learning how to integrate **Machine Learning models with full-stack systems**.
+I am a **Full Stack (MERN) Developer** with a strong interest in  
+📊 **Data Analysis**, 🤖 **Machine Learning**, and 🧠 **Problem Solving**.
 
-💡 I believe in:
-- Writing clean, scalable code  
-- Strong problem-solving through DSA  
-- Turning data and ML models into usable products  
+I enjoy:
+- Building complete **end-to-end applications**
+- Working with **data & preprocessing**
+- Solving DSA problems and improving logical thinking
+- Integrating **ML models into real, usable products**
+
+🎯 **Goal:**  
+To become a developer who designs **intelligent, scalable, real-world applications**.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### 👩‍💻 Languages
-C | Java | Python | JavaScript | R | HTML | CSS  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,java,python,javascript,r,html,css&perline=7" />
+</p>
 
-### 🌐 Frontend
-React | HTML5 | CSS3  
+### 🎨 Frontend Development
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,html,css&perline=6" />
+</p>
 
 ### ⚙️ Backend & APIs
-Node.js | Express.js | FastAPI | REST APIs  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=6" />
+</p>
 
 ### 🗄️ Database
-MongoDB  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb&perline=6" />
+</p>
 
-### 📊 Data & ML
-Excel | Pandas | NumPy | Matplotlib  
+### 📊 Data & Machine Learning
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python&perline=6" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+</p>
 
 ### 🧰 Tools & Platforms
-Git | GitHub | VS Code | Postman | Google Colab  
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,googlecolab&perline=7" />
+</p>
 
 ---
 
-## 📌 Projects
+## 🚀 Projects
 
-- 🌦️ **Weather Application**  
-  Real-time weather app using external APIs with a clean UI.  
-  **Tech:** React, JavaScript, API integration  
+🌦️ **Weather App**  
+• Real-time weather data using APIs  
+• Clean and responsive UI  
+**Tech:** React, JavaScript  
 
-- 💰 **Expense Tracker**  
-  Full-stack application to manage daily expenses with CRUD operations.  
-  **Tech:** React, Node.js, Express, MongoDB  
+💰 **Expense Tracker**  
+• Full-stack expense management system  
+• CRUD operations with backend integration  
+**Tech:** React, Node.js, Express, MongoDB  
 
-- 📇 **Contact Manager**  
-  Simple contact management system with frontend-backend integration.  
-  **Tech:** HTML, CSS, JavaScript, Node.js, Express  
+📇 **Contact Manager**  
+• Simple contact management system  
+• Frontend + Backend connectivity  
+**Tech:** HTML, CSS, JavaScript, Node.js  
 
 ---
 
 ## 🌱 Currently Learning
 
-- Data handling & preprocessing  
-- Machine Learning fundamentals  
-- Data Structures & Algorithms  
-- Problem solving on LeetCode & HackerRank  
-
----
-
-## 🧠 Problem Solving
-
-- Actively practicing **DSA**  
-- Solving problems on **LeetCode** & **HackerRank**  
-- Focus on writing optimized and clean solutions  
+- 🤖 Machine Learning fundamentals  
+- 📊 Data handling & preprocessing  
+- 🧠 Data Structures & Algorithms  
+- 💻 Problem solving on LeetCode & HackerRank  
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/saloni-shaw/="_blank">
+<p align="center">
+  <a href="https://www.linkedin.com/in/saloni-shaw/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
-  <a href="saloni6289@gmail.com" target="_blank">
+  <a href="mailto:saloni6289@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
   <a href="https://discord.com/channels/@me" target="_blank">
@@ -96,9 +118,9 @@ Git | GitHub | VS Code | Postman | Google Colab
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saloni-Shaw&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-⭐ *“Building end-to-end solutions by combining problem-solving, data, and full-stack development.”*
+⭐ <i>Learning, building, and growing — one real-world project at a time.</i>
